@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_score" label="Score d'adéquation" language="en" table="x_1064577_ai_porta_candidature">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_score</element>
+            <help/>
+            <hint/>
+            <label>Score d'adéquation</label>
+            <language>en</language>
+            <name>x_1064577_ai_porta_candidature</name>
+            <plural>Score d'adéquations</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 13:05:03</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Score d'adéquation</sys_name>
+            <sys_package display_value="Ai Portal" source="x_1064577_ai_porta">6109482d3b91f6505bbebffe23e45a8a</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Ai Portal">6109482d3b91f6505bbebffe23e45a8a</sys_scope>
+            <sys_update_name>sys_documentation_x_1064577_ai_porta_candidature_u_score_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 13:05:03</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

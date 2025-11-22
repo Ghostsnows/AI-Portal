@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_restricted_caller_access">
+    <sys_restricted_caller_access action="INSERT_OR_UPDATE">
+        <description/>
+        <operation>read</operation>
+        <rca_type>real_rca</rca_type>
+        <source>0bcff9740a0006d400ae1a384168533a</source>
+        <source_scope display_value="Global">global</source_scope>
+        <source_table>sys_security_acl</source_table>
+        <source_type>11</source_type>
+        <status>2</status>
+        <sys_class_name>sys_restricted_caller_access</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 13:25:16</sys_created_on>
+        <sys_id>0f1150213b15f6505bbebffe23e45a24</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>global</sys_name>
+        <sys_package display_value="Ai Portal" source="x_1064577_ai_porta">6109482d3b91f6505bbebffe23e45a8a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ai Portal">6109482d3b91f6505bbebffe23e45a8a</sys_scope>
+        <sys_update_name>sys_restricted_caller_access_0f1150213b15f6505bbebffe23e45a24</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 13:25:16</sys_updated_on>
+        <target name="x_1064577_ai_porta_candidature" target_table="sys_db_object">c37c0ce53b51f6505bbebffe23e45a0f</target>
+        <target_scope display_value="Ai Portal">6109482d3b91f6505bbebffe23e45a8a</target_scope>
+        <target_table>sys_db_object</target_table>
+        <target_type>1</target_type>
+    </sys_restricted_caller_access>
+</record_update>

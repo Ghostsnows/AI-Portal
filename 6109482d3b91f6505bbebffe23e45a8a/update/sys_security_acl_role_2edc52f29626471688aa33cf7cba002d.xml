@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 13:05:05</sys_created_on>
+        <sys_id>2edc52f29626471688aa33cf7cba002d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1064577_ai_porta_candidature.</sys_name>
+        <sys_package display_value="Ai Portal" source="x_1064577_ai_porta">6109482d3b91f6505bbebffe23e45a8a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ai Portal">6109482d3b91f6505bbebffe23e45a8a</sys_scope>
+        <sys_security_acl display_value="x_1064577_ai_porta_candidature">1bc1abb3ce464ceb846fa22b7903c3fe</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_2edc52f29626471688aa33cf7cba002d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 13:05:05</sys_updated_on>
+        <sys_user_role display_value="x_1064577_ai_porta.recruiter" name="x_1064577_ai_porta.recruiter">8f70ab03c88b4f9ba6116e0978ae1f49</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

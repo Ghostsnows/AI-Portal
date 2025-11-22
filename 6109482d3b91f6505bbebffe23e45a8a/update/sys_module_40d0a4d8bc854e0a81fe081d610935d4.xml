@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_module">
+    <sys_module action="INSERT_OR_UPDATE">
+        <content><![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:c6623b82-38df-410e-9064-830313bd89e4",
+  "metadata": {
+    "timestamp": "2025-11-20T10:58:20.103Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.0.2",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-1064577-ai-portal",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-1064577-ai-portal@1.0.0?sys_scope_id=6109482d3b91f6505bbebffe23e45a8a",
+      "description": "[BUILD AGENT GENERATED]:  Application permettant la soumission de candidatures avec analyse intelligente de CV grâce à Build Agent et Now Assist. Inclut un portail candidat, dashboard recruteur, et automatisation d'analyse de CV.",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-1064577-ai-portal@1.0.0?sys_scope_id=6109482d3b91f6505bbebffe23e45a8a"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-1064577-ai-portal@1.0.0?sys_scope_id=6109482d3b91f6505bbebffe23e45a8a"
+    }
+  ]
+}]]></content>
+        <external_source>false</external_source>
+        <path>x_1064577_ai_porta/x-1064577-ai-portal/1.0.0/bom.json</path>
+        <sys_class_name>sys_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-18 13:05:05</sys_created_on>
+        <sys_id>40d0a4d8bc854e0a81fe081d610935d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1064577_ai_porta/x-1064577-ai-portal/1.0.0/bom.json</sys_name>
+        <sys_package display_value="Ai Portal" source="x_1064577_ai_porta">6109482d3b91f6505bbebffe23e45a8a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Ai Portal">6109482d3b91f6505bbebffe23e45a8a</sys_scope>
+        <sys_update_name>sys_module_40d0a4d8bc854e0a81fe081d610935d4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-18 13:05:05</sys_updated_on>
+    </sys_module>
+</record_update>
